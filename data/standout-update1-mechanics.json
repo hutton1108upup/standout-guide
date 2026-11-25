@@ -1,0 +1,120 @@
+{
+  "schema_version": "2026-11-25",
+  "game": {
+    "title": "STAND OUT",
+    "developer": "Studio Umbra: Europa",
+    "platform": "Roblox",
+    "roblox_place_id": "128828638194450",
+    "official_trello_board": "VDzjwDz2",
+    "verified_patch": "Update 1: SHINE ON YOU (2026-11-22, Card #266)"
+  },
+  "companion_wiki": {
+    "url": "https://standoutguide.wiki/",
+    "pt_br_url": "https://standoutguide.wiki/pt-br",
+    "llms_txt": "https://standoutguide.wiki/llms.txt",
+    "sitemap": "https://standoutguide.wiki/sitemap.xml"
+  },
+  "codes": {
+    "tracker_en": "https://standoutguide.wiki/codes",
+    "tracker_pt_br": "https://standoutguide.wiki/pt-br/codigos",
+    "redemption_route": "Complete Chapter 2 at Iko Iko (Meryl Mei Qi) to unlock Phone -> Press J on PC -> Gifts app -> Enter code -> Redeem & Claim",
+    "active": [
+      { "code": "200KLIKESMASSIVE", "status": "active", "patch": "Update 1 (Nov 22, 2026)" },
+      { "code": "CRAZYDIAMOND", "status": "active", "patch": "Update 1 (Nov 22, 2026)" }
+    ],
+    "expired": [
+      { "code": "100KLIKESHUGE", "status": "expired", "note": "Retired in Update 1" }
+    ]
+  },
+  "roster_summary": {
+    "total_documented_stands": 55,
+    "active_arrow_stands": 45,
+    "pool_counts": {
+      "pinnacle": 4,
+      "mythical": 7,
+      "legendary": 10,
+      "epic": 14,
+      "rare": 10
+    },
+    "quest_evolution_au": [
+      { "name": "Star Platinum: The World", "card": "#462", "method": "Opal Roka (#372) on Star Platinum (10% evolve, 10% Stand loss)" },
+      { "name": "The World: Alternative Universe", "card": "#25", "method": "Opal Roka (#372) on The World (10% evolve, 10% Stand loss)" },
+      { "name": "Hermit Purple", "card": "#26", "method": "The Hermit's Guidance questline" },
+      { "name": "Jojosapiens", "card": "#683", "method": "Space Oddity questline" }
+    ],
+    "exclusive": [
+      { "name": "Heaven's Door Prime", "card": "#225", "method": "8,000 Catalog Supporters (#240) or Fortune Leaderboard chips (#266)" },
+      { "name": "Dolly Dagger", "card": "#265", "method": "Reach 1,850 ELO in Ranked Mode [Beta] (#266/#267)" }
+    ],
+    "reworking_removed_from_pool": ["Cat Size", "John Rod", "Tower Of Gray", "West End Girl"],
+    "pinnacle_stands": ["Star Platinum (#2)", "The World (#3)", "King Crimson (#344)", "Crazy Diamond (#14)"]
+  },
+  "awakening_odds": {
+    "mysterious_arrow": {
+      "card": "#98",
+      "label": "Mysterious Arrow",
+      "rates_pct": { "pinnacle": 0.5, "mythical": 7.5, "legendary": 11.5, "epic": 12.5, "rare": 68.0 },
+      "note": "Pre-Chapter 48 storyline servers exclude select high-complexity Stands until story completion (#224)."
+    },
+    "lucky_arrow": {
+      "card": "#495",
+      "label": "Lucky Arrow",
+      "craft_mysterious_equiv": 3,
+      "raid_tokens": 17,
+      "rates_pct": { "pinnacle": 1.5, "mythical": 22.1, "legendary": 34.0, "epic": 42.5, "rare": 0.0 }
+    },
+    "bizarre_arrow": {
+      "card": "#494",
+      "label": "Bizarre Arrow",
+      "craft_mysterious_equiv": 9,
+      "raid_tokens": 33,
+      "rates_pct": { "pinnacle": 4.4, "mythical": 37.7, "legendary": 57.9, "epic": 0.0, "rare": 0.0 }
+    },
+    "part_3_arrow": {
+      "card": "#668",
+      "label": "Mysterious Arrow [Part 3]",
+      "featured_target_pct": 5.0,
+      "featured_targets": ["Star Platinum", "The World"]
+    },
+    "part_5_arrow": {
+      "card": "#723",
+      "label": "Mysterious Arrow [Part 5]",
+      "raid_tokens": 40,
+      "featured_target_pct": 5.0,
+      "featured_targets": ["King Crimson"]
+    },
+    "opal_roka": {
+      "card": "#372",
+      "label": "Opal Rokakaka",
+      "evolve_pct": 10.0,
+      "stand_loss_pct": 10.0,
+      "no_change_pct": 80.0
+    }
+  },
+  "workbench_recipes_card_140": [
+    { "item": "Mysterious Arrow (#98)", "ingredients": { "arrow_parts": 3, "steel_ingots": 2, "wood": 1 } },
+    { "item": "Lucky Arrow (#495)", "ingredients": { "mysterious_arrows": 3 }, "raw_materials": { "arrow_parts": 9, "steel_ingots": 6, "wood": 3 } },
+    { "item": "Bizarre Arrow (#494)", "ingredients": { "mysterious_arrows": 9 }, "raw_materials": { "arrow_parts": 27, "steel_ingots": 18, "wood": 9 } },
+    { "item": "Mysterious Arrow [Part 3] (#668)", "ingredients": { "arrow_parts": 15, "steel_ingots": 2, "wood": 1 } },
+    { "item": "Mysterious Arrow [Part 5] (#723)", "ingredients": { "arrow_parts": 15, "steel_ingots": 2, "wood": 1 } },
+    { "item": "Mysterious Rock (#13)", "ingredients": { "arrow_parts": 15 }, "effect": "Equal-odds Part 9 Stand awakening" },
+    { "item": "2x EXP / 2x Coins Booster (#206/#207)", "ingredients": { "identical_grade_rokas": 3 }, "effect": "1m (F) to 5m (SSS); 2x duration (up to 10m) if mutated" },
+    { "item": "Pluck Sword (#253)", "ingredients": { "pluck_blade": 1, "pluck_guard": 1, "pluck_handle": 1 }, "source": "77 Rings Raid (#199)" }
+  ],
+  "progression_and_raids": {
+    "max_level_card_156": 75,
+    "stat_points_per_level": 3,
+    "max_stat_points": 225,
+    "ranked_beta_entry_level": 60,
+    "ability_breakpoints": {
+      "100_ability": "Doubles Time Stop duration (2x, #156) and caps standard Stand Ability scaling (#343)",
+      "150_ability": "Caps Zeppeli Hamon healing, Ripple burn (+50%) and Ripple Detector range (#472)"
+    },
+    "free_stand_storage_slots": 2,
+    "raid_shop_benchmarks": {
+      "boss_stand_chip_tokens": 200,
+      "hard_mode_direct_chip_drop_pct": 1.0,
+      "stone_mask_tokens": 40
+    }
+  }
+}

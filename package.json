@@ -1,0 +1,26 @@
+{
+  "name": "standout-guide",
+  "version": "1.1.0",
+  "description": "Unofficial Roblox STAND OUT Update 1 strategy wiki index, verified Trello mechanics JSON dataset (55 Stands, Arrow odds, Workbench recipes, 108 Alt Colors, EN + PT-BR) & CLI probability calculator",
+  "homepage": "https://standoutguide.wiki/",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "calc": "node scripts/arrow-and-craft-calc.mjs",
+    "test": "node scripts/arrow-and-craft-calc.mjs --arrow bizarre --rolls 25 --stand \"Crazy Diamond\" --raids 20"
+  },
+  "keywords": [
+    "stand-out",
+    "roblox",
+    "roblox-stand-out",
+    "stand-out-wiki",
+    "stand-out-guide",
+    "stand-out-odds",
+    "stand-out-codes",
+    "stand-out-trello",
+    "jojo"
+  ]
+}

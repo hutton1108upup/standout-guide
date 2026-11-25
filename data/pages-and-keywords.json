@@ -1,0 +1,225 @@
+{
+  "site": "https://standoutguide.wiki/",
+  "updated": "2026-11-25",
+  "languages": ["en", "pt-BR"],
+  "primary_hubs": [
+    {
+      "path": "/",
+      "url": "https://standoutguide.wiki/",
+      "locale": "en",
+      "primary_keyword": "stand out wiki",
+      "secondary_keywords": ["stand out", "stand out roblox guide", "roblox stand out"],
+      "intent": "Broad companion wiki, verified Update 1 overview, and interactive tool launchpad"
+    },
+    {
+      "path": "/stand-rarity",
+      "url": "https://standoutguide.wiki/stand-rarity",
+      "locale": "en",
+      "primary_keyword": "stand out odds",
+      "secondary_keywords": ["stand out stand chances", "stand out stand rarity", "stand out arrow odds calculator"],
+      "intent": "Interactive cumulative arrow & individual Stand probability calculator (Mysterious, Lucky, Bizarre, Part 3/5, Opal Roka)"
+    },
+    {
+      "path": "/codes",
+      "url": "https://standoutguide.wiki/codes",
+      "locale": "en",
+      "primary_keyword": "stand out codes",
+      "secondary_keywords": ["codes in stand out", "roblox stand out codes", "how to redeem codes in stand out"],
+      "intent": "Verified Update 1 active Phone -> Gifts promo codes (200KLIKESMASSIVE, CRAZYDIAMOND) & milestone tracker"
+    },
+    {
+      "path": "/best-stand",
+      "url": "https://standoutguide.wiki/best-stand",
+      "locale": "en",
+      "primary_keyword": "stand out tier list",
+      "secondary_keywords": ["best stand in stand out", "stand out stands tier list", "stand out pvp tier list"],
+      "intent": "Filterable PvP, Raid, and Scavenging Stand rankings updated for Update 1 balance changes"
+    },
+    {
+      "path": "/trello",
+      "url": "https://standoutguide.wiki/trello",
+      "locale": "en",
+      "primary_keyword": "stand out trello",
+      "secondary_keywords": ["roblox stand out trello", "stand out official trello link"],
+      "intent": "Searchable index of official Studio Umbra: Europa Trello board VDzjwDz2 cards and categories"
+    },
+    {
+      "path": "/stands",
+      "url": "https://standoutguide.wiki/stands",
+      "locale": "en",
+      "primary_keyword": "stand out stands list",
+      "secondary_keywords": ["all stands in stand out", "stand out wiki stands"],
+      "intent": "Searchable 55-Stand directory with rarity filters, Trello card IDs, and pre-story pool rules"
+    },
+    {
+      "path": "/guides/skins",
+      "url": "https://standoutguide.wiki/guides/skins",
+      "locale": "en",
+      "primary_keyword": "stand out skins",
+      "secondary_keywords": ["stand out alt colors", "alt stand colors stand out"],
+      "intent": "Searchable catalog of all 38 Stand sets (108 free Alt Stand Colors) and Phone app quest rules"
+    },
+    {
+      "path": "/guides/ranked-mode",
+      "url": "https://standoutguide.wiki/guides/ranked-mode",
+      "locale": "en",
+      "primary_keyword": "stand out ranked mode",
+      "secondary_keywords": ["how to get dolly dagger stand out", "stand out 1850 elo"],
+      "intent": "Level 60 Ranked Mode [Beta] entry rules, 1v1 meta counter matrix, and 1,850 ELO Dolly Dagger unlock"
+    },
+    {
+      "path": "/guides/raids",
+      "url": "https://standoutguide.wiki/guides/raids",
+      "locale": "en",
+      "primary_keyword": "stand out raids",
+      "secondary_keywords": ["stand out raid tokens", "77 rings raid stand out", "train raid stand out"],
+      "intent": "Interactive 200-Token Boss Chip pity planner plus Train, Highway Star, and 77 Rings raid rewards"
+    },
+    {
+      "path": "/guides/quests",
+      "url": "https://standoutguide.wiki/guides/quests",
+      "locale": "en",
+      "primary_keyword": "hermit purple quest stand out",
+      "secondary_keywords": ["museum errands stand out", "clean business quest stand out", "space oddity quest stand out"],
+      "intent": "Step-by-step walkthroughs for Hermit Purple, Jojosapiens, Museum Errands, and Sketchy Man quests"
+    },
+    {
+      "path": "/guides/npc-locations",
+      "url": "https://standoutguide.wiki/guides/npc-locations",
+      "locale": "en",
+      "primary_keyword": "stand out npc locations",
+      "secondary_keywords": ["d'arby location stand out", "stand out map", "lisa lisa location stand out"],
+      "intent": "O'ahu island map landmarks, Huber fast-travel stops, D'Arby Docks, Big Chop, and quest NPCs"
+    },
+    {
+      "path": "/guides/stand-storage",
+      "url": "https://standoutguide.wiki/guides/stand-storage",
+      "locale": "en",
+      "primary_keyword": "stand out stand storage",
+      "secondary_keywords": ["how to store stands in stand out", "d'arby go fish stand out"],
+      "intent": "How to unlock 2 free Stand Storage slots at D'Arby and Update 1 Stand Chip rules"
+    },
+    {
+      "path": "/guides/arrows",
+      "url": "https://standoutguide.wiki/guides/arrows",
+      "locale": "en",
+      "primary_keyword": "stand out arrows",
+      "secondary_keywords": ["stand out bizarre arrow", "lucky arrow stand out", "part 3 arrow stand out"],
+      "intent": "Mysterious, Lucky, Bizarre, and Part 3/Part 5 Focus Arrow crafting and F2P farming routes"
+    },
+    {
+      "path": "/guides/vampire",
+      "url": "https://standoutguide.wiki/guides/vampire",
+      "locale": "en",
+      "primary_keyword": "stand out vampire",
+      "secondary_keywords": ["how to get stone mask stand out", "vampire cloak stand out"],
+      "intent": "Stone Mask unlock (40 Raid Tokens or DIO drop), Vampire Cloak sunlight shield, and moveset"
+    },
+    {
+      "path": "/guides/hamon",
+      "url": "https://standoutguide.wiki/guides/hamon",
+      "locale": "en",
+      "primary_keyword": "stand out hamon",
+      "secondary_keywords": ["zeppeli hamon stand out", "caesar hamon stand out", "jonathan hamon stand out"],
+      "intent": "Lisa Lisa Volcano trainer (10,000 Coins) and Jonathan, Caesar, and Zeppeli Hamon paths compared"
+    },
+    {
+      "path": "/guides/controls",
+      "url": "https://standoutguide.wiki/guides/controls",
+      "locale": "en",
+      "primary_keyword": "stand out controls",
+      "secondary_keywords": ["how to shift lock in stand out", "stand out pc keybinds"],
+      "intent": "PC keybinds, Left Alt camera/shift lock, Perfect Block (F), Pose EX (P), and car driving keys"
+    },
+    {
+      "path": "/guides/evolution",
+      "url": "https://standoutguide.wiki/guides/evolution",
+      "locale": "en",
+      "primary_keyword": "opal roka stand out",
+      "secondary_keywords": ["how to get sptw stand out", "how to get twau stand out"],
+      "intent": "Opal Rokakaka 10% evolution vs 10% Stand loss math for SPTW and TWAU"
+    },
+    {
+      "path": "/guides/progression",
+      "url": "https://standoutguide.wiki/guides/progression",
+      "locale": "en",
+      "primary_keyword": "stand out story walkthrough",
+      "secondary_keywords": ["rohan villa stand out", "stand out chapter 48"],
+      "intent": "Chapters 1 to 48 main storyline walkthrough, Rohan's Villa stealth puzzle, and post-story pool unlock"
+    },
+    {
+      "path": "/beginner-guide",
+      "url": "https://standoutguide.wiki/beginner-guide",
+      "locale": "en",
+      "primary_keyword": "stand out beginner guide",
+      "secondary_keywords": ["how to get phone in stand out", "stand out f2p guide"],
+      "intent": "First 30 minutes on O'ahu: unlocking the Phone at Iko Iko, free storage slots, and early arrows"
+    },
+    {
+      "path": "/updates",
+      "url": "https://standoutguide.wiki/updates",
+      "locale": "en",
+      "primary_keyword": "stand out update 1",
+      "secondary_keywords": ["stand out patch notes", "shine on you update stand out"],
+      "intent": "Verified Update 1 (SHINE ON YOU) patch notes, balance buffs/nerfs, and new Stands"
+    }
+  ],
+  "pt_br_hubs": [
+    {
+      "path": "/pt-br",
+      "url": "https://standoutguide.wiki/pt-br",
+      "locale": "pt-BR",
+      "primary_keyword": "stand out roblox guia",
+      "secondary_keywords": ["stand out wiki pt-br", "guia stand out"]
+    },
+    {
+      "path": "/pt-br/raridade",
+      "url": "https://standoutguide.wiki/pt-br/raridade",
+      "locale": "pt-BR",
+      "primary_keyword": "raridade dos stands stand out",
+      "secondary_keywords": ["chances das flechas stand out", "calculadora stand out"]
+    },
+    {
+      "path": "/pt-br/codigos",
+      "url": "https://standoutguide.wiki/pt-br/codigos",
+      "locale": "pt-BR",
+      "primary_keyword": "codigos de stand out",
+      "secondary_keywords": ["codigos stand out", "stand out codes pt-br"]
+    },
+    {
+      "path": "/pt-br/melhores-stands",
+      "url": "https://standoutguide.wiki/pt-br/melhores-stands",
+      "locale": "pt-BR",
+      "primary_keyword": "melhores stands stand out",
+      "secondary_keywords": ["tier list stand out", "qual o melhor stand do stand out"]
+    },
+    {
+      "path": "/pt-br/stands",
+      "url": "https://standoutguide.wiki/pt-br/stands",
+      "locale": "pt-BR",
+      "primary_keyword": "stands de stand out",
+      "secondary_keywords": ["todos os stands stand out", "lista de stands stand out"]
+    },
+    {
+      "path": "/pt-br/trello",
+      "url": "https://standoutguide.wiki/pt-br/trello",
+      "locale": "pt-BR",
+      "primary_keyword": "stand out trello portugues",
+      "secondary_keywords": ["trello oficial stand out"]
+    },
+    {
+      "path": "/pt-br/missoes",
+      "url": "https://standoutguide.wiki/pt-br/missoes",
+      "locale": "pt-BR",
+      "primary_keyword": "missoes stand out",
+      "secondary_keywords": ["missao hermit purple stand out"]
+    },
+    {
+      "path": "/pt-br/armazenamento",
+      "url": "https://standoutguide.wiki/pt-br/armazenamento",
+      "locale": "pt-BR",
+      "primary_keyword": "como guardar stand no stand out",
+      "secondary_keywords": ["darby stand out"]
+    }
+  ]
+}
