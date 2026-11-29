@@ -28,6 +28,22 @@
       "intent": "Verified Nov 26 Thanksgiving active Phone -> Gifts promo codes (REAL200KLIKES, THANKFULFORSTANDOUT) & 250K milestone tracker"
     },
     {
+      "path": "/guides/thanksgiving-event",
+      "url": "https://standoutguide.wiki/guides/thanksgiving-event",
+      "locale": "en",
+      "primary_keyword": "stand out thanksgiving event",
+      "secondary_keywords": ["over heaven turkey stand out", "turkey mount stand out", "turkey wings stand out", "turkey tendency stand out"],
+      "intent": "Nov 26 Turkey Tendency seasonal guide: Normal/Lucky/Bizarre/Over Heaven Turkey Pinnacle Chip drops, mount taming (#297), and +100% Jump Wings (#294)"
+    },
+    {
+      "path": "/map",
+      "url": "https://standoutguide.wiki/map",
+      "locale": "en",
+      "primary_keyword": "stand out map",
+      "secondary_keywords": ["roblox stand out map", "stand out oahu map", "stand out fast travel"],
+      "intent": "Interactive O'ahu map index across all 20 Trello locations, 50-Coin Huber stops, Gang Base plots (#363), and coastal farming zones"
+    },
+    {
       "path": "/guides/gangs",
       "url": "https://standoutguide.wiki/guides/gangs",
       "locale": "en",
@@ -42,6 +58,22 @@
       "primary_keyword": "stand out materials guide",
       "secondary_keywords": ["how to get arrow shards in stand out", "how to get wood and steel in stand out", "stand out workbench"],
       "intent": "Interactive Workbench (#140) deficit calculator plus Wood, Steel Ingot, Arrow Part, and Metal Detector farming"
+    },
+    {
+      "path": "/guides/rokakaka",
+      "url": "https://standoutguide.wiki/guides/rokakaka",
+      "locale": "en",
+      "primary_keyword": "how to reset stand in standout",
+      "secondary_keywords": ["stand out rokakaka guide", "emerald roka stand out", "how to get rid of a stand in stand out"],
+      "intent": "Emerald Roka (#367) Stand reset, Sapphire Roka (#385) Sub-Ability wipe, 3x public Gang growing rooms, and Big Chop fruit mixing"
+    },
+    {
+      "path": "/guides/trading",
+      "url": "https://standoutguide.wiki/guides/trading",
+      "locale": "en",
+      "primary_keyword": "how to trade in stand out",
+      "secondary_keywords": ["can you trade in stand out", "stand out trading", "stand out item value calculator"],
+      "intent": "Interactive Raid-Token item trade calculator, account-bound item rules, Stand Chip warnings, and Yo-Yo Ma scam protection"
     },
     {
       "path": "/guides/part-9",
