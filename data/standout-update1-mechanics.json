@@ -1,12 +1,12 @@
 {
-  "schema_version": "2026-11-25",
+  "schema_version": "2026-11-29",
   "game": {
     "title": "STAND OUT",
     "developer": "Studio Umbra: Europa",
     "platform": "Roblox",
     "roblox_place_id": "128828638194450",
     "official_trello_board": "VDzjwDz2",
-    "verified_patch": "Update 1: SHINE ON YOU (2026-11-22, Card #266)"
+    "verified_patch": "Update 1 + Thanksgiving Turkey Tendency (2026-11-26, Cards #266, #283, #289)"
   },
   "companion_wiki": {
     "url": "https://standoutguide.wiki/",
@@ -19,12 +19,27 @@
     "tracker_pt_br": "https://standoutguide.wiki/pt-br/codigos",
     "redemption_route": "Complete Chapter 2 at Iko Iko (Meryl Mei Qi) to unlock Phone -> Press J on PC -> Gifts app -> Enter code -> Redeem & Claim",
     "active": [
-      { "code": "200KLIKESMASSIVE", "status": "active", "patch": "Update 1 (Nov 22, 2026)" },
-      { "code": "CRAZYDIAMOND", "status": "active", "patch": "Update 1 (Nov 22, 2026)" }
+      { "code": "REAL200KLIKES", "reward": "2 Bizarre Arrows, 4,000 Dalas", "status": "active", "patch": "Thanksgiving Update (Nov 26, 2026, Card #287)" },
+      { "code": "THANKFULFORSTANDOUT", "reward": "3 Mysterious Arrows, 500 Dalas, 1 Hour of 2x EXP", "status": "active", "patch": "Thanksgiving Update (Nov 26, 2026, Card #288)" }
     ],
     "expired": [
+      { "code": "200KLIKESMASSIVE", "status": "expired", "note": "Moved to Expired Codes (#203) on Nov 26, 2026" },
+      { "code": "CRAZYDIAMOND", "status": "expired", "note": "Moved to Expired Codes (#203) on Nov 26, 2026" },
       { "code": "100KLIKESHUGE", "status": "expired", "note": "Retired in Update 1" }
     ]
+  },
+  "seasonal_thanksgiving_event": {
+    "name": "Turkey Tendency",
+    "changelog_card": "#289",
+    "turkey_types": [
+      { "name": "Normal Turkey (#291)", "drops": ["10 EXP", "Turkey Dinner (#295)", "Turkey Wings (#294)", "Table Turkey (#296)"] },
+      { "name": "Lucky Turkey (#292)", "drops": ["10 EXP", "Lucky Arrow (#495)", "Turkey Dinner", "Turkey Wings", "Table Turkey"] },
+      { "name": "Bizarre Turkey (#300)", "server_announcement": true, "drops": ["10 EXP", "Bizarre Arrow (#494)", "Turkey Dinner", "Turkey Wings", "Table Turkey"] },
+      { "name": "Over Heaven Turkey (#293)", "server_announcement": true, "drops": ["10 EXP", "Random Pinnacle Stand Chip at equal chances (#33/#454)", "Turkey Dinner", "Turkey Wings", "Table Turkey"] }
+    ],
+    "mount_taming_card_297": "Consume Turkey Dinner (#295) while facing a full-health turkey to tame a ridable Turkey Mount (leaps, glides, pecks).",
+    "turkey_wings_card_294": "+2 Health, -5 Strength, -5 Ability, +5% Damage Resistance, +100% Jump Height",
+    "turkey_overdrive_card_298": "Random world event boosting turkey spawn rates to 5x for 3 minutes (private servers have 50% lower base spawns)."
   },
   "roster_summary": {
     "total_documented_stands": 55,

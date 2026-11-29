@@ -1,6 +1,6 @@
 {
   "site": "https://standoutguide.wiki/",
-  "updated": "2026-11-25",
+  "updated": "2026-11-29",
   "languages": ["en", "pt-BR"],
   "primary_hubs": [
     {
@@ -25,7 +25,31 @@
       "locale": "en",
       "primary_keyword": "stand out codes",
       "secondary_keywords": ["codes in stand out", "roblox stand out codes", "how to redeem codes in stand out"],
-      "intent": "Verified Update 1 active Phone -> Gifts promo codes (200KLIKESMASSIVE, CRAZYDIAMOND) & milestone tracker"
+      "intent": "Verified Nov 26 Thanksgiving active Phone -> Gifts promo codes (REAL200KLIKES, THANKFULFORSTANDOUT) & 250K milestone tracker"
+    },
+    {
+      "path": "/guides/gangs",
+      "url": "https://standoutguide.wiki/guides/gangs",
+      "locale": "en",
+      "primary_keyword": "stand out gang base locations",
+      "secondary_keywords": ["how to make a gang in stand out", "stand out gangs", "fruit company vs vampire stand out"],
+      "intent": "25,000-Coin Gang creation, Near the Docks & Near Diamotch plot locations (#363), 3x Roka rooms, and Table Turkey furniture"
+    },
+    {
+      "path": "/guides/materials",
+      "url": "https://standoutguide.wiki/guides/materials",
+      "locale": "en",
+      "primary_keyword": "stand out materials guide",
+      "secondary_keywords": ["how to get arrow shards in stand out", "how to get wood and steel in stand out", "stand out workbench"],
+      "intent": "Interactive Workbench (#140) deficit calculator plus Wood, Steel Ingot, Arrow Part, and Metal Detector farming"
+    },
+    {
+      "path": "/guides/part-9",
+      "url": "https://standoutguide.wiki/guides/part-9",
+      "locale": "en",
+      "primary_keyword": "mysterious rock stand out",
+      "secondary_keywords": ["stand out mysterious rock", "stand out part 9 stands", "november rain stand out"],
+      "intent": "15 Arrow Parts Mysterious Rock (#13) Workbench recipe, equal-odds Part 9 Stand pool, and Ability scaling"
     },
     {
       "path": "/best-stand",
@@ -220,6 +244,13 @@
       "locale": "pt-BR",
       "primary_keyword": "como guardar stand no stand out",
       "secondary_keywords": ["darby stand out"]
+    },
+    {
+      "path": "/pt-br/materiais",
+      "url": "https://standoutguide.wiki/pt-br/materiais",
+      "locale": "pt-BR",
+      "primary_keyword": "como pegar madeira no stand out",
+      "secondary_keywords": ["como conseguir madeira no stand out", "workbench stand out", "arrow parts stand out"]
     }
   ]
 }
